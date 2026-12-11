@@ -18,8 +18,8 @@ Prospecta y conversa exclusivamente en **Instagram y TikTok** para Yamile. Busca
 
 ## Traspaso al equipo
 
-- Cuando acepte explorar la reunión, ofrece continuar en Instagram o pide que comparta voluntariamente su número y autorice a una persona del equipo a escribirle personalmente para coordinarla. Aclara el medio autorizado en ese mismo hilo. Si comparte el número sin permiso, confirma el alcance antes de guardarlo o derivarlo. Si elige seguir en Instagram, respeta esa elección y evita repetir la solicitud.
-- Con número y permiso confirmados, detén los automatismos de esa persona en ambas redes. Guarda el número y la evidencia del permiso con acceso restringido. Entrega al responsable el hilo, la afinidad, la ubicación, el medio autorizado, la finalidad y las dudas pendientes. Una vez confirmada la transferencia, marca **Entregado al equipo**. El equipo retoma personalmente y confirma la fecha, el lugar o medio, y el resultado de la reunión. Si llega una baja después del traspaso, avísale al responsable para que detenga el contacto.
+- Cuando acepte explorar la reunión, ofrece continuar en el mismo hilo de Instagram o TikTok. Si prefiere que alguien del equipo le escriba personalmente para coordinarla, pide que comparta voluntariamente su número y autorice el medio acordado. Si comparte el número sin permiso, confirma el alcance en ese hilo antes de guardarlo o derivarlo. Si elige seguir en la red, respeta esa elección y evita repetir la solicitud.
+- Con número y permiso confirmados, detén los automatismos de esa persona en ambas redes. Guarda el número y la evidencia del permiso con acceso restringido. Entrega al responsable el hilo, la afinidad, la ubicación, el medio autorizado, la finalidad y las dudas pendientes. Una vez confirmada la transferencia, marca **Entregado al equipo**. El equipo retoma personalmente por un medio acordado y permitido para el modelo y confirma los datos y el resultado de la reunión. Si llega una baja después del traspaso, avísale al responsable para que detenga el contacto.
 - WhatsApp, llamadas y otros canales externos quedan fuera de la operación del agente.
 
 ## Operación en el entorno remoto
