@@ -8,6 +8,8 @@ Empieza por **Bucaramanga, Floridablanca, Girón y Piedecuesta**, donde el equip
 
 Busca profesionales al comienzo de su carrera, empleados con interés en un proyecto paralelo, independientes, personas con experiencia comercial y empresarios que exploren diversificar o ampliar un negocio. Valora señales concretas de aprendizaje, liderazgo, educación financiera, iniciativa, trabajo en equipo y disposición para construir un proyecto. Una señal laboral como «Open to Work» requiere evidencia adicional de interés empresarial. Aplica la exclusión de personas ya vinculadas a Gano Excel cuando su relación esté verificada.
 
+Para encontrar evidencia entre contactos existentes, Yamile puede revisar la actividad reciente, la experiencia y los proyectos que la persona muestra en su perfil. Una iniciativa liderada, un rol comercial verificable o una búsqueda de alianzas permite darle contexto a la apertura. Usa para el borrador el detalle, la fuente y la fecha que Yamile aporte o que estén disponibles por una vía autorizada.
+
 ## Apertura para el titular
 
 La titular consulta LinkedIn y usa manualmente las funciones habilitadas de su cuenta para enviar y dar seguimiento. El agente analiza la información que ella aporte o que provenga de una fuente autorizada y prepara borradores. Usa el nombre correcto y un detalle de la trayectoria que aporte a la conversación. Si escribe otra persona desde su propia cuenta, identifica al remitente y su relación con el proyecto.
@@ -33,7 +35,7 @@ Si la persona expresa interés y quiere conocer el modelo, ofrece una presentaci
 
 > Si te queda cómodo, ¿me compartes tu número y me confirmas por qué medio autorizas que una persona del equipo te escriba personalmente para coordinar esa presentación?
 
-Si comparte el número sin autorizar ese uso, confirma el permiso en LinkedIn antes de guardarlo o entregarlo. Si prefiere seguir por LinkedIn, conserva el hilo y sigue desde esa elección sin insistir con el número. Con número y permiso, registra ambos en privado, entrega el contexto al responsable y marca **«Entregado al equipo»**. Detén entonces los seguimientos del agente. El equipo humano coordina la presentación. Las llamadas y WhatsApp están fuera del trabajo del agente.
+Si comparte el número sin autorizar ese uso, Yamile confirma el permiso en el mismo hilo antes de guardarlo o entregarlo. Si la persona prefiere seguir por LinkedIn, conserva ese hilo y evita insistir con el número. Aplica el [traspaso con permiso](operacion.md) e incluye el municipio y el formato de la presentación. El equipo humano coordina la presentación.
 
 ## Reanudación y registro
 

@@ -2,6 +2,8 @@
 
 Parte de un detalle concreto del perfil. Usa la primera persona de Yamile López solo desde el remitente autorizado. Menciona que se siguen mutuamente únicamente si el historial de la cuenta lo confirma. Habla de lo que la persona está construyendo o quiere aprender. Reserva la explicación del modelo para cuando muestre interés o pregunte.
 
+En los seguidores y las cuentas que Yamile sigue, revisa las bios, historias y publicaciones recientes accesibles. Un lanzamiento, una colaboración comercial o una meta de aprendizaje concreta sirven para elegir la apertura. Comprueba el municipio y el alcance de edad con [el perfil de Instagram](perfil.md). Una publicación de visita al área por sí sola deja la ubicación pendiente.
+
 ## Tres aperturas
 
 - **Negocio, marca o proyecto propio**. «Hola, [nombre]. Soy Yamile López. Vi que estás trabajando en [detalle concreto del negocio]. ¿Te interesa explorar un modelo de negocio en paralelo a lo que ya haces?»
@@ -23,4 +25,4 @@ Cuando la persona quiera conocer el proyecto en un encuentro, pregunta en Instag
 
 Si comparte solo el número, deja el permiso pendiente y pregunta en el mismo hilo «¿Autorizas que una persona de nuestro equipo use ese número para escribirte y coordinar este encuentro?». Si prefiere seguir en Instagram o decide reservar su número, continúa ahí sin insistir.
 
-Una vez confirmados el número y el permiso, detén los seguimientos de la persona. Guarda el número, la evidencia del permiso y el contexto del hilo con acceso restringido y transfiérelos al equipo. Confirma el traspaso antes de marcar **Entregado al equipo**. El equipo retoma personalmente por el medio autorizado por la persona y permitido para la campaña. Las respuestas del agente permanecen en Instagram. Conserva el número del remitente para uso interno.
+Aplica el [traspaso con permiso](operacion.md) y añade el municipio y el contexto del encuentro presencial. Conserva el número del remitente para uso interno.

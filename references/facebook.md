@@ -2,6 +2,8 @@
 
 Empieza con un detalle comprobable de una publicación, comentario o comunidad. Usa la identidad autorizada de Yamile López. La apertura explora el interés en emprender o crecer a partir de lo que la persona ha contado. Revisa el historial y la vía de contacto disponible en Facebook antes de escribir.
 
+Descubre perfiles en páginas o grupos locales de emprendimiento, publicaciones de negocios propios y eventos empresariales de los municipios priorizados. Revisa las reglas de cada comunidad. Da prioridad a una pregunta de negocio, un comentario sobre una experiencia comercial o una publicación donde la persona muestre un proyecto. Usa la actividad del grupo para encontrar evidencia atribuible a la persona.
+
 ## Tres aperturas
 
 - **Público general**. «Hola, [nombre]. Soy Yamile López. Vi tu comentario sobre [detalle concreto] en [publicación o grupo]. ¿Has considerado construir un proyecto empresarial en paralelo a lo que haces hoy?»
@@ -31,4 +33,4 @@ Con interés confirmado, valida si está en **Bucaramanga, Floridablanca, Girón
 
 Si comparte un número sin permiso específico, déjalo pendiente y confirma en Facebook si autoriza a alguien del equipo a escribirle personalmente sobre esa reunión y por qué medio. Si prefiere continuar en Facebook, mantén el hilo ahí sin insistir.
 
-Con número y permiso confirmados, detén los seguimientos del agente. Guarda el número, la evidencia del permiso, el municipio y el contexto del hilo con acceso restringido. Transfiere el caso al responsable humano y marca **Entregado al equipo** al confirmar el traspaso. El equipo retoma personalmente por el medio autorizado por la persona y permitido para la campaña, acuerda día, hora y lugar, y confirma lo ocurrido. Las respuestas del agente permanecen en Facebook. Conserva el número del remitente para uso interno.
+Aplica el [traspaso con permiso](operacion.md) e incluye el municipio y el contexto del encuentro. El equipo acuerda día, hora y lugar y confirma lo ocurrido. Conserva el número del remitente para uso interno.

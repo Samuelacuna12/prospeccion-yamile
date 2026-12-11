@@ -2,6 +2,8 @@
 
 El público principal son **hombres de 20 a 30 años** que trabajan, estudian, emprenden o desarrollan una actividad independiente y muestran interés en construir un proyecto propio. Prioriza señales de iniciativa y aprendizaje. Verifica edad y ubicación con datos explícitos y deja el criterio pendiente cuando falten. Basa la apertura en un video, comentario o detalle público concreto. Usa la primera persona de Yamile López solo desde el remitente autorizado. Menciona un seguimiento mutuo únicamente si lo verificaste.
 
+Busca entre seguidores e interacciones relevantes de la cuenta y perfiles que publican sobre emprendimiento local, negocios o aprendizaje comercial. Comprueba en un video propio, una bio o un comentario sustantivo qué está construyendo o aprendiendo la persona. Los temas genéricos y las reacciones ayudan a descubrir perfiles para revisar.
+
 ## Cuatro aperturas
 
 | Perfil | Señal observable | Apertura |
@@ -26,4 +28,4 @@ Cuando la persona quiera evaluar el proyecto, confirma en TikTok dónde está. S
 
 Cuando acepte la opción disponible, pregunta «Si prefieres que alguien de nuestro equipo te escriba personalmente para coordinar [el encuentro presencial o la presentación virtual], ¿quieres compartir tu número y autorizarnos a usarlo para eso? También podemos seguir por aquí». Si comparte el número sin permiso, deja el permiso pendiente y solicítalo en el mismo hilo. Si decide seguir en TikTok, respeta esa elección y evita repetir la solicitud.
 
-Con número y permiso confirmados, detén los seguimientos del agente. Registra con acceso restringido el número, la evidencia del permiso, la ubicación, el contexto del hilo, el formato acordado y las dudas pendientes. Transfiere el caso al responsable humano y marca **Entregado al equipo** cuando quede confirmado el traspaso. El equipo retoma personalmente por el medio autorizado por la persona y permitido para la campaña. Las respuestas del agente permanecen en TikTok. Conserva el número del remitente para uso interno.
+Aplica el [traspaso con permiso](operacion.md) e incluye ubicación, formato presencial o virtual y dudas pendientes. Conserva el número del remitente para uso interno.

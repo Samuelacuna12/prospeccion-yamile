@@ -1,4 +1,4 @@
-# Perfil de Instagram y propuesta de Prospección Yamile
+# Perfil y propuesta de Prospección Yamile
 
 ## Identidad y propuesta
 
@@ -6,11 +6,25 @@ Yamile López es empresaria y desarrolla un proyecto empresarial con **Gano Exce
 
 Confirma con Yamile qué datos del modelo, productos, formación y condiciones están vigentes antes de comunicarlos. Cualquier afirmación sobre presencia internacional o mercados operativos requiere evidencia actual. Explica la compensación, incluidos los ingresos residuales si corresponden, únicamente con el plan vigente y sus condiciones. Evita atribuir ganancias, plazos, costos, requisitos o dedicación probable sin información verificada.
 
-## A quién buscar
+## Señales de búsqueda y afinidad
+
+Busca una publicación, descripción profesional, video, comentario sustantivo o respuesta atribuible a la persona. Empieza por perfiles con una señal reciente o con un proyecto vigente. Registra la fuente, el detalle y la fecha cuando esté disponible.
+
+| Señal | Dónde se puede comprobar |
+| --- | --- |
+| Experiencia comercial | Trayectoria en ventas o atención de clientes, evidencia de una marca que opera o descripción del canal comercial de un proyecto. |
+| Proyecto propio o interés empresarial | Publicación propia sobre un lanzamiento, prueba de una idea, búsqueda de aliados o intención explícita de emprender. |
+| Iniciativa, liderazgo y formación | Organización de un equipo o proyecto, material que explica un aprendizaje de negocio o una meta de desarrollar una habilidad comercial. |
+| Interés en una actividad paralela | Declaración de que explora una segunda fuente de ingresos o un proyecto empresarial compatible con lo que ya hace. |
+| Ubicación operativa | Municipio declarado, actividad profesional local verificable o confirmación en el hilo. |
+
+Usa la señal más específica para priorizar y personalizar. Un seguidor, una reacción, pertenecer a un grupo o buscar empleo aportan contexto. Confirma el interés empresarial en lo que la persona publica o responde. La compatibilidad con el público y el permiso de contacto se verifican por separado.
+
+## Público de Instagram
 
 Hombres y mujeres de **20 a 40 años** ubicados en **Bucaramanga, Floridablanca, Girón o Piedecuesta**. Parte de los seguidores de la cuenta de Yamile y de las cuentas que ella sigue, entre personas con quienes todavía no ha conversado. Verifica la relación con la cuenta y el historial accesible antes de preparar un primer contacto. Si el historial es incompleto, deja ese criterio pendiente.
 
-Prioriza personas con iniciativa y apertura a evaluar un proyecto empresarial. Busca señales que ellas mismas hayan expresado al hablar de aprendizajes, metas, proyectos, alianzas o desarrollo profesional. La relación de seguimiento aporta contexto. La afinidad y el interés requieren evidencia propia, como una publicación o una respuesta expresa. Evita deducir carencias económicas, nivel de ingresos o capacidad de inversión por el oficio, las publicaciones o el estilo de vida.
+Evita deducir carencias económicas, nivel de ingresos o capacidad de inversión por el oficio, las publicaciones o el estilo de vida. Usa los criterios de las guías propias para el público de las otras tres redes.
 
 | Segmento | Señales observables de afinidad |
 | --- | --- |

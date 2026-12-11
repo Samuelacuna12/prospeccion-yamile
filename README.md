@@ -9,6 +9,8 @@ Skill portable de Codex para apoyar la prospección de Yamile López en LinkedIn
 
 > Usa $prospeccion-yamile en modo borrador. Caso ficticio. Una emprendedora de Girón sigue a Yamile y publicó el lanzamiento de su marca. No hay una conversación previa. Propón una apertura y explica cómo gestionarías que te compartiera su número sin aclarar el permiso.
 
-El agente trabaja dentro de las vías permitidas en las cuatro redes. En LinkedIn, el titular usa los borradores con las funciones habilitadas de su cuenta. Cuando la persona comparte su número y autoriza que alguien del equipo le escriba, el agente entrega el contexto y detiene sus seguimientos. El equipo retoma personalmente y coordina la reunión. Conserva las credenciales, los permisos y los teléfonos en los sistemas autorizados del entorno remoto.
+## Guías de operación
 
-Consulta las guías de [LinkedIn](references/linkedin.md), [Instagram](references/instagram.md), [Facebook](references/facebook.md) y [TikTok](references/tiktok.md), junto con el [perfil de Instagram y la propuesta empresarial](references/perfil.md).
+El [procedimiento de operación](references/operacion.md) forma la base del trabajo desde la verificación del perfil hasta el traspaso al equipo y el registro de la reunión. Las [reglas de los canales](references/canales.md) cubren los mecanismos y las ventanas permitidas.
+
+Consulta el [perfil y la propuesta empresarial](references/perfil.md) y la guía de [LinkedIn](references/linkedin.md), [Instagram](references/instagram.md), [Facebook](references/facebook.md) o [TikTok](references/tiktok.md) para aplicar sus filtros, aperturas y respuestas. En LinkedIn, Yamile usa personalmente los borradores desde su cuenta.
