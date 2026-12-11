@@ -1,6 +1,6 @@
 # Conversaciones de Yamile en TikTok
 
-El público principal son **hombres de 20 a 30 años** que trabajan, estudian, emprenden o desarrollan una actividad independiente y muestran interés en construir un proyecto propio. Prioriza señales de iniciativa y aprendizaje. Verifica edad y ubicación con datos explícitos y deja el criterio pendiente cuando falten. Basa la apertura en un video, comentario o detalle público concreto. Usa la primera persona de Yamile López solo desde el remitente autorizado. Menciona un seguimiento mutuo únicamente si lo verificaste.
+Busca **hombres de 20 a 40 años** que trabajan, estudian, emprenden o desarrollan una actividad independiente y muestran interés en construir un proyecto propio. El arquetipo de Yamile, de **20 a 30 años**, tiene la prioridad más alta. Considera a los de 31 a 40 si muestran afinidad empresarial concreta y encajan con el territorio y la modalidad que el equipo puede atender. Verifica edad y ubicación con datos explícitos y deja el criterio pendiente cuando falten. Basa la apertura en un video, comentario o detalle público concreto. Usa la primera persona de Yamile López solo desde el remitente autorizado. Menciona un seguimiento mutuo únicamente si lo verificaste.
 
 Busca entre seguidores e interacciones relevantes de la cuenta y perfiles que publican sobre emprendimiento local, negocios o aprendizaje comercial. Comprueba en un video propio, una bio o un comentario sustantivo qué está construyendo o aprendiendo la persona. Los temas genéricos y las reacciones ayudan a descubrir perfiles para revisar.
 

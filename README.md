@@ -11,6 +11,6 @@ Skill portable de Codex para apoyar la prospección de Yamile López en LinkedIn
 
 ## Guías de operación
 
-El [procedimiento de operación](references/operacion.md) forma la base del trabajo desde la verificación del perfil hasta el traspaso al equipo y el registro de la reunión. Las [reglas de los canales](references/canales.md) cubren los mecanismos y las ventanas permitidas.
+El [procedimiento de operación](references/operacion.md) forma la base del trabajo desde la verificación del perfil hasta el traspaso al equipo y el registro de la reunión. Las [reglas de los canales](references/canales.md) cubren los mecanismos, las ventanas permitidas y las metas por red.
 
 Consulta el [perfil y la propuesta empresarial](references/perfil.md) y la guía de [LinkedIn](references/linkedin.md), [Instagram](references/instagram.md), [Facebook](references/facebook.md) o [TikTok](references/tiktok.md) para aplicar sus filtros, aperturas y respuestas. En LinkedIn, Yamile usa personalmente los borradores desde su cuenta.

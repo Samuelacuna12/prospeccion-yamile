@@ -4,6 +4,8 @@ Parte de un detalle concreto del perfil. Usa la primera persona de Yamile López
 
 En los seguidores y las cuentas que Yamile sigue, revisa las bios, historias y publicaciones recientes accesibles. Un lanzamiento, una colaboración comercial o una meta de aprendizaje concreta sirven para elegir la apertura. Comprueba el municipio y el alcance de edad con [el perfil de Instagram](perfil.md). Una publicación de visita al área por sí sola deja la ubicación pendiente.
 
+Incluye emprendedores que muestran lo que construyen, mamás que mencionan un proyecto o interés en negocios, deportistas que exploran una marca, servicio o alianza, y estudiantes que expresan interés en emprender. Usa una señal empresarial que la persona haya compartido voluntariamente y elige la apertura según esa señal.
+
 ## Tres aperturas
 
 - **Negocio, marca o proyecto propio**. «Hola, [nombre]. Soy Yamile López. Vi que estás trabajando en [detalle concreto del negocio]. ¿Te interesa explorar un modelo de negocio en paralelo a lo que ya haces?»

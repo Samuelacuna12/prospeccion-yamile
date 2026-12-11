@@ -2,7 +2,7 @@
 
 Empieza con un detalle comprobable de una publicación, comentario o comunidad. Usa la identidad autorizada de Yamile López. La apertura explora el interés en emprender o crecer a partir de lo que la persona ha contado. Revisa el historial y la vía de contacto disponible en Facebook antes de escribir.
 
-Descubre perfiles en páginas o grupos locales de emprendimiento, publicaciones de negocios propios y eventos empresariales de los municipios priorizados. Revisa las reglas de cada comunidad. Da prioridad a una pregunta de negocio, un comentario sobre una experiencia comercial o una publicación donde la persona muestre un proyecto. Usa la actividad del grupo para encontrar evidencia atribuible a la persona.
+Busca personas de **20 a 30 años** entre amistades ya agregadas a la cuenta de Yamile y en páginas de emprendimiento. Las publicaciones de negocios propios, grupos locales y eventos empresariales de los municipios priorizados también pueden aportar señales. Revisa las reglas de cada comunidad. Da prioridad a una pregunta de negocio, un comentario sobre una experiencia comercial o una publicación donde la persona muestre un proyecto. Si falta evidencia de edad, registra el criterio como pendiente.
 
 ## Tres aperturas
 

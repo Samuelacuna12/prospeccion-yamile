@@ -2,7 +2,7 @@
 
 ## A quién buscar
 
-Trabaja con contactos ya agregados a LinkedIn con quienes Yamile aún no haya conversado. Verifica el historial antes de preparar una apertura. Prioriza mujeres y hombres de **20 a 40 años** con señales de iniciativa e interés empresarial. Valora cada caso por su afinidad. La edad, la trayectoria o la experiencia, por sí solas, no determinan el encaje de una persona adulta.
+Prioriza contactos ya agregados a LinkedIn con quienes Yamile aún no haya conversado. Revisa también páginas de emprendimiento para descubrir perfiles que compartan proyectos propios, aprendizajes o búsquedas de alianzas. Verifica historial, relación con la cuenta y vía disponible antes de preparar una apertura. Prioriza mujeres y hombres de **20 a 40 años** con señales de iniciativa e interés empresarial. Valora cada caso por su afinidad.
 
 Empieza por **Bucaramanga, Floridablanca, Girón y Piedecuesta**, donde el equipo puede organizar encuentros presenciales. Considera otras ciudades de Colombia cuando formen parte de la expansión aprobada y haya una vía de atención confirmada. Registra ubicación y edad como pendientes si faltan datos explícitos. Una visita al área no confirma que la persona pueda asistir.
 

@@ -1,6 +1,6 @@
 # Flujo de prospección y entrega
 
-Aplica el buyer persona, los mercados y el tipo de reunión definidos en la skill activa. Trabaja en español colombiano salvo que el piloto indique otro idioma. Usa las [vías por canal](canales.md) para determinar cómo puede proceder la cuenta. Cada responsable conserva la titularidad de sus conversaciones.
+Aplica el buyer persona, los mercados y el tipo de reunión definidos en la skill activa. Trabaja en español colombiano salvo que el piloto indique otro idioma. Usa las [vías, los nichos y las metas por red](canales.md) para elegir perfiles y organizar los bloques de trabajo. Cada responsable conserva la titularidad de sus conversaciones.
 
 ## Selección con evidencia
 
@@ -11,6 +11,7 @@ Aplica el buyer persona, los mercados y el tipo de reunión definidos en la skil
 ## Conversación
 
 - **Apertura.** Identifica al remitente, menciona un detalle auténtico y haz una pregunta breve relacionada con el perfil. En una consulta entrante, responde primero lo que la persona pidió. Usa la voz del titular solo en el texto preparado para su cuenta o remitente autorizado.
+- **Tono humano y resolutivo.** Escribe como responderías en esa conversación. Reconoce la situación que la persona expresó, di con claridad qué puedes ofrecerle y propón un siguiente paso concreto. Si duda de la dedicación, explica las actividades y tiempos confirmados u ofrece averiguarlos en el mismo hilo. Adapta la extensión y el vocabulario a su mensaje. Evita halagos de plantilla, falsa familiaridad y suposiciones sobre sus ingresos, familia, estudios o metas.
 - **Si pregunta de qué se trata.** Explica en una o dos frases la naturaleza real de la propuesta, las actividades y la organización que participa cuando estén confirmadas. Presenta el propósito de la reunión antes de pedir datos de contacto. Da el contexto necesario para que la persona pueda decidir.
 - **Si pregunta por inversión, dedicación, actividades o ingresos.** Responde con los términos vigentes y comprobados de esa campaña y mercado. Si falta un dato, consulta al responsable y pausa la invitación hasta aclararlo. Evita promesas de resultados y cualquier insinuación de que se trata de una vacante cuando es una propuesta empresarial.
 - **Si está ocupada o ya tiene un proyecto.** Adapta el ángulo a lo que realmente expresó. Si quiere retomar en otra fecha, conserva su preferencia y pausa hasta entonces. Si prefiere seguir en la red de origen, respeta esa elección y evita repetir la solicitud de número.
